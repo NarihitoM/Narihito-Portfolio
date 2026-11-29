@@ -104,7 +104,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/img/og-v2.jpg",
+        url: "/img/og-v3.jpg",
         width: 1200,
         height: 630,
         alt: "Narihito - full-stack & agentic AI developer portfolio",
@@ -115,7 +115,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Narihito (Hein Htet Aung) - Full-Stack & Agentic AI Developer Portfolio",
     description: SITE_DESCRIPTION,
-    images: ["/img/og-v2.jpg"],
+    images: ["/img/og-v3.jpg"],
   },
   robots: {
     index: true,
