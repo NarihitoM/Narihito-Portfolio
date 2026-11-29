@@ -67,7 +67,7 @@ const lexend = Lexend({
 
 const SITE_URL = "https://narihito-portfolio.vercel.app";
 const SITE_DESCRIPTION =
-  "Narihito (Hein Htet Aung) is a full-stack developer who builds web apps with Next.js, React, TypeScript and Node.js, plus AI tools that ship to real users. Browse his projects, skills and experience, or get in touch.";
+  "Narihito (Hein Htet Aung) is a full-stack developer building web apps and AI tools that ship to real users. Browse his projects, skills and experience, or get in touch.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -104,7 +104,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/img/og.jpg",
+        url: "/img/og-v2.jpg",
         width: 1200,
         height: 630,
         alt: "Narihito - full-stack & agentic AI developer portfolio",
@@ -115,7 +115,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Narihito (Hein Htet Aung) - Full-Stack & Agentic AI Developer Portfolio",
     description: SITE_DESCRIPTION,
-    images: ["/img/og.jpg"],
+    images: ["/img/og-v2.jpg"],
   },
   robots: {
     index: true,
