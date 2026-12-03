@@ -507,6 +507,11 @@ html[data-a11y-size="130"] {
   zoom: calc(1 / var(--a11y-zoom, 1));
 }
 
+.a11y-drawer {
+  width: calc(100vw / var(--a11y-zoom, 1));
+  height: calc(100dvh / var(--a11y-zoom, 1));
+}
+
 html[data-a11y-font="hyperlegible"] {
   --a11y-font: var(--font-atkinson);
 }
