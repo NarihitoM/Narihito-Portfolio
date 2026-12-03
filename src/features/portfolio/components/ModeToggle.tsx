@@ -15,14 +15,15 @@ export function ModeToggle() {
       return;
     }
 
-    const x = event.clientX;
-    const y = event.clientY;
+    const zoom = Number.parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+    const x = event.clientX / zoom;
+    const y = event.clientY / zoom;
     const transition = document.startViewTransition(() => flushSync(() => setTheme(next)));
 
     transition.ready.then(() => {
       const endRadius = Math.hypot(
-        Math.max(x, window.innerWidth - x),
-        Math.max(y, window.innerHeight - y),
+        Math.max(x, window.innerWidth / zoom - x),
+        Math.max(y, window.innerHeight / zoom - y),
       );
       document.documentElement.animate(
         { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${endRadius}px at ${x}px ${y}px)`] },
