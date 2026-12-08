@@ -512,6 +512,15 @@ html[data-a11y-size="130"] {
   height: calc(100dvh / var(--a11y-zoom, 1));
 }
 
+.a11y-dialog {
+  max-height: calc(85dvh / var(--a11y-zoom, 1));
+}
+
+.a11y-lightbox-image {
+  max-width: calc(90vw / var(--a11y-zoom, 1));
+  max-height: calc(85vh / var(--a11y-zoom, 1));
+}
+
 html[data-a11y-font="hyperlegible"] {
   --a11y-font: var(--font-atkinson);
 }

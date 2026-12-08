@@ -77,7 +77,7 @@ export function ProjectDialog({ project, onClose }: { project: ProjectCard; onCl
       <div
         ref={panelRef}
         data-lenis-prevent
-        className="relative flex flex-col gap-6 w-full max-w-[720px] max-h-[85dvh] overflow-y-auto overscroll-contain rounded-[8px] border border-border-glow bg-bg-alt p-6 md:p-8"
+        className="relative flex flex-col gap-6 w-full max-w-[720px] a11y-dialog overflow-y-auto overscroll-contain rounded-[8px] border border-border-glow bg-bg-alt p-6 md:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <DialogCloseButton onClick={handleClose} />

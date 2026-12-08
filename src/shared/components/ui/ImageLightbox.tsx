@@ -76,7 +76,7 @@ export function ImageLightbox({ src, alt, onClose }: { src: string; alt: string;
         <img
           src={src}
           alt={alt}
-          className="block h-auto max-h-[85vh] w-auto max-w-[90vw] object-contain"
+          className="block h-auto w-auto a11y-lightbox-image object-contain"
         />
       </div>
     </div>,
